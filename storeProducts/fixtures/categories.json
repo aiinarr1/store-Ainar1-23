@@ -1,0 +1,42 @@
+[
+{
+  "model": "storeProducts.productcategory",
+  "pk": 1,
+  "fields": {
+    "name": "Topwear",
+    "description": "Discover our curated selection of topwear designed to elevate your everyday style. From effortless basics to statement pieces, this category includes everything you need for versatile, modern looks.\\r\\n\\r\\nExplore T-shirts, blouses, shirts, sweaters, hoodies, and tops crafted with attention to comfort, quality, and fit. Whether you“re dressing for work, casual outings, or relaxed weekends, our topwear pairs seamlessly with any bottom to create a balanced outfit.\\r\\n\\r\\nPerfect for layering or wearing on its own, our topwear collection blends timeless silhouettes with contemporary trends ◊ making it easy to express your personal style all year round."
+  }
+},
+{
+  "model": "storeProducts.productcategory",
+  "pk": 2,
+  "fields": {
+    "name": "Bottomwear",
+    "description": "Complete your look with our versatile bottomwear collection, designed for comfort and modern style. This category features wardrobe staples that balance function and fashion.\\r\\n\\r\\nDiscover pants, jeans, skirts, shorts, and relaxed silhouettes that move with you throughout the day. Whether styled casually or dressed up, our bottomwear pairs effortlessly with any top for a polished, confident look."
+  }
+},
+{
+  "model": "storeProducts.productcategory",
+  "pk": 3,
+  "fields": {
+    "name": "Shoes",
+    "description": "Step into style with our carefully selected range of shoes made for everyday wear and special moments alike. Designed to complement your wardrobe, each pair combines comfort, durability, and contemporary design.\\r\\n\\r\\nFrom casual essentials to elevated styles, our footwear is crafted to support your lifestyle while adding the perfect finishing touch to any outfit."
+  }
+},
+{
+  "model": "storeProducts.productcategory",
+  "pk": 4,
+  "fields": {
+    "name": "Accessories",
+    "description": "Finish your look with thoughtfully designed accessories that add character and balance to your outfit. Small details make a big difference.\\r\\n\\r\\nExplore bags, belts, hats, scarves, and jewelry created to complement both everyday and statement looks. Whether subtle or bold, our accessories are the perfect way to express your personal style."
+  }
+},
+{
+  "model": "storeProducts.productcategory",
+  "pk": 5,
+  "fields": {
+    "name": "Popular",
+    "description": "Explore the most-loved styles our customers can“t get enough of. The Popular category brings together bestsellers and trending pieces that define the season.\\r\\n\\r\\nFrom everyday essentials to standout favorites, these items are chosen for their style, comfort, and versatility. Easy to wear and effortless to style, they“re perfect for building outfits you“ll reach for again and again."
+  }
+}
+]

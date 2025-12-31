@@ -1,0 +1,242 @@
+[
+{
+  "model": "storeProducts.product",
+  "pk": 1,
+  "fields": {
+    "name": "Adidas Forum Low ‘White Victory Blue’ Basketball-Style Shoes",
+    "description": "",
+    "price": "65000.00",
+    "quantity": 6,
+    "image": "products/adidas-shoes.jpg",
+    "category": 3
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 2,
+  "fields": {
+    "name": "Nike Dunk Low 'Midnight Navy' Retro Sneakers",
+    "description": "",
+    "price": "78000.00",
+    "quantity": 5,
+    "image": "products/nike-shoes.jpg",
+    "category": 3
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 3,
+  "fields": {
+    "name": "New Balance 530 'White Silver Navy' Retro Running Shoes",
+    "description": "",
+    "price": "99000.00",
+    "quantity": 7,
+    "image": "products/newbalance-shoes.jpg",
+    "category": 3
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 4,
+  "fields": {
+    "name": "Puma Speedcat LS ‘Black White’ Motorsport Shoes",
+    "description": "",
+    "price": "85000.00",
+    "quantity": 7,
+    "image": "products/puma-shoes.jpg",
+    "category": 3
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 5,
+  "fields": {
+    "name": "New York Yankees Classic 59FIFTY Fitted Hat",
+    "description": "",
+    "price": "34000.00",
+    "quantity": 5,
+    "image": "products/cap-popular.jpg",
+    "category": 5
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 6,
+  "fields": {
+    "name": "Adidas shoes",
+    "description": "",
+    "price": "110000.00",
+    "quantity": 3,
+    "image": "products/shoes-popular.jpg",
+    "category": 5
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 7,
+  "fields": {
+    "name": "Wide leg jeans",
+    "description": "",
+    "price": "24000.00",
+    "quantity": 4,
+    "image": "products/jeans-popular.jpg",
+    "category": 5
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 8,
+  "fields": {
+    "name": "\"All We Need Is Money\" Hoodie",
+    "description": "",
+    "price": "45000.00",
+    "quantity": 6,
+    "image": "products/hoodie-popular.jpg",
+    "category": 5
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 9,
+  "fields": {
+    "name": "Gentle Monster Style Square Frame Glasses",
+    "description": "",
+    "price": "29000.00",
+    "quantity": 7,
+    "image": "products/glasses-accessories.jpg",
+    "category": 4
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 10,
+  "fields": {
+    "name": "Series 9 Smartwatch with Black Sport Band",
+    "description": "",
+    "price": "128000.00",
+    "quantity": 2,
+    "image": "products/smartwatch-accessories.jpg",
+    "category": 4
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 11,
+  "fields": {
+    "name": "Triple Layer Diamond Solitaire Necklace in Sterling Silver",
+    "description": "",
+    "price": "78000.00",
+    "quantity": 4,
+    "image": "products/necklace-accessories.jpg",
+    "category": 4
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 12,
+  "fields": {
+    "name": "Luxury Gathered Leather Top-Handle Bag",
+    "description": "",
+    "price": "130000.00",
+    "quantity": 5,
+    "image": "products/bag-accessories.jpg",
+    "category": 4
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 13,
+  "fields": {
+    "name": "Dark Wash High-Rise Straight Leg Jeans",
+    "description": "",
+    "price": "30000.00",
+    "quantity": 5,
+    "image": "products/jeans-bottomwear.jpg",
+    "category": 2
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 14,
+  "fields": {
+    "name": "High-Rise Black Flared Leg Trousers",
+    "description": "",
+    "price": "18000.00",
+    "quantity": 6,
+    "image": "products/leggins-bottomwear.jpg",
+    "category": 2
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 15,
+  "fields": {
+    "name": "High-Waisted Wide-Leg Pleated Trousers",
+    "description": "",
+    "price": "23000.00",
+    "quantity": 6,
+    "image": "products/pants-bottomwear.jpg",
+    "category": 2
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 16,
+  "fields": {
+    "name": "Classic Black Mini Skirt with Belt Loops",
+    "description": "",
+    "price": "15000.00",
+    "quantity": 5,
+    "image": "products/skirt-bottomwear.jpg",
+    "category": 2
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 17,
+  "fields": {
+    "name": "Brown Coat",
+    "description": "",
+    "price": "80000.00",
+    "quantity": 3,
+    "image": "products/coat.png",
+    "category": 1
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 18,
+  "fields": {
+    "name": "GAP Hoodie",
+    "description": "",
+    "price": "25000.00",
+    "quantity": 5,
+    "image": "products/gap-hoodie.jpg",
+    "category": 1
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 19,
+  "fields": {
+    "name": "Leather Jacket",
+    "description": "",
+    "price": "36000.00",
+    "quantity": 7,
+    "image": "products/leather-jacket.jpg",
+    "category": 1
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 20,
+  "fields": {
+    "name": "Sweater",
+    "description": "",
+    "price": "23000.00",
+    "quantity": 2,
+    "image": "products/sweater-brown.jpg",
+    "category": 1
+  }
+}
+]
